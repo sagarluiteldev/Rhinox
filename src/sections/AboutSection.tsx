@@ -1,17 +1,17 @@
 import { SectionHeading, SocialLinks } from '@/components/common';
-import { careerMilestones, founderBio } from '@/data';
+import { studioHighlights, studioProfile } from '@/data';
 
 export const AboutSection = () => (
   <section className="about-section" id="about" aria-labelledby="about-heading">
-    <SectionHeading id="about-heading" title="Meet Sagar" variant="ghost" />
+    <SectionHeading id="about-heading" title={studioProfile.ghostTitle} variant="ghost" />
 
     <div className="container">
       <div className="about-grid">
         <div className="about-portrait-wrap" data-reveal>
           <div className="about-portrait-frame">
             <img
-              src={founderBio.photo}
-              alt={`${founderBio.name} — ${founderBio.title}`}
+              src={studioProfile.image}
+              alt={`${studioProfile.name} studio showcase`}
               className="about-portrait-img"
               loading="lazy"
             />
@@ -20,7 +20,7 @@ export const AboutSection = () => (
           </div>
 
           <img
-            src={founderBio.orbitImage}
+            src={studioProfile.orbitImage}
             alt=""
             className="portrait-seal-img"
             aria-hidden="true"
@@ -29,15 +29,15 @@ export const AboutSection = () => (
 
         <div className="about-bio-col" data-reveal>
           <div>
-            <h3 className="about-founder-title">{founderBio.title}</h3>
-            <p className="about-founder-copy">{founderBio.description}</p>
+            <h3 className="about-founder-title">{studioProfile.title}</h3>
+            <p className="about-founder-copy">{studioProfile.description}</p>
           </div>
 
-          <ul className="career-list" aria-label="Career History">
-            {careerMilestones.map((item) => (
-              <li key={item.role} className="career-row">
-                <span className="career-role">{item.role}</span>
-                <span className="career-period">{item.period}</span>
+          <ul className="career-list" aria-label="Studio Capabilities">
+            {studioHighlights.map((item) => (
+              <li key={item.title} className="career-row">
+                <span className="career-role">{item.title}</span>
+                <span className="career-period">{item.meta}</span>
               </li>
             ))}
           </ul>

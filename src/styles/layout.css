@@ -274,12 +274,14 @@ main {
 .brand-wordmark {
   display: inline-flex;
   align-items: center;
+  flex-shrink: 0;
   gap: 10px;
   font-family: var(--font-display);
   font-size: 27px;
   font-weight: 400;
   line-height: 1;
   letter-spacing: -0.01em;
+  white-space: nowrap;
   color: var(--accent);
   transition: opacity 0.2s var(--ease-framer);
 }
@@ -455,6 +457,7 @@ main {
   align-items: flex-end;
   padding: 16px 24px 0;
   overflow: hidden;
+  container-type: inline-size;
   user-select: none;
   pointer-events: none;
 }
@@ -462,7 +465,7 @@ main {
 .footer-wordmark {
   display: block;
   font-family: var(--font-display);
-  font-size: clamp(86px, 22.8vw, 332px);
+  font-size: clamp(2.25rem, 14.5vw, 13rem);
   font-weight: 400;
   line-height: 0.82;
   letter-spacing: -0.02em;
@@ -470,6 +473,12 @@ main {
   text-align: center;
   white-space: nowrap;
   padding-top: 8px;
+}
+
+@supports (font-size: 1cqi) {
+  .footer-wordmark {
+    font-size: clamp(2.25rem, 15cqi, 13rem);
+  }
 }
 
 .footer-frost-overlay {

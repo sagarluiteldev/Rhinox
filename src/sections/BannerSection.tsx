@@ -9,7 +9,7 @@ export const BannerSection = () => {
       <div className="banner-frame">
         <img
           src={asset('dT5S1njJpyHvznBNeTmMAwfBcqQ.png')}
-          alt="Rhinox design showcase collage"
+          alt="RhinoxLabs design showcase collage"
           className="banner-img"
           decoding="sync"
           fetchPriority="high"

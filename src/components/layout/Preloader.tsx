@@ -12,7 +12,7 @@ interface PreloaderProps {
   onFinish: () => void;
 }
 
-/** First-load articulated Rhinox preloader running a single eased horn strike before revealing the site. */
+/** First-load articulated RhinoxLabs preloader running a single eased horn strike before revealing the site. */
 export const Preloader: FC<PreloaderProps> = ({ onRevealStart, onFinish }) => {
   const [exiting, setExiting] = useState(false);
 
@@ -36,7 +36,7 @@ export const Preloader: FC<PreloaderProps> = ({ onRevealStart, onFinish }) => {
     <div
       className={`preloader-overlay ${exiting ? 'is-exiting' : ''}`}
       role="status"
-      aria-label="Loading Rhinox"
+      aria-label="Loading RhinoxLabs"
     >
       <div className="preloader-stage">
         <div className="preloader-rhino-rig" aria-hidden="true">

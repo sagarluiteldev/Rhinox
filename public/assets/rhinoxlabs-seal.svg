@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none">
+  <defs>
+    <path
+      id="seal-ring"
+      d="M 90, 90 m -64, 0 a 64,64 0 1,1 128,0 a 64,64 0 1,1 -128,0"
+    />
+  </defs>
+  <circle cx="90" cy="90" r="88" fill="#464646" stroke="rgba(255,255,255,0.16)" stroke-width="1.5" />
+  <text
+    fill="#ffffff"
+    font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+    font-size="11.2"
+    font-weight="600"
+    letter-spacing="1.6"
+  >
+    <textPath href="#seal-ring" startOffset="0%" textLength="386" lengthAdjust="spacing">
+      RHINOXLABS • DESIGN &amp; ENGINEERING •
+    </textPath>
+  </text>
+  <g transform="translate(90 90) rotate(-32)" stroke="#ffffff" stroke-width="1.8" opacity="0.92">
+    <ellipse cx="-8" cy="0" rx="18" ry="27" />
+    <ellipse cx="0" cy="0" rx="18" ry="27" />
+    <ellipse cx="8" cy="0" rx="18" ry="27" />
+  </g>
+</svg>

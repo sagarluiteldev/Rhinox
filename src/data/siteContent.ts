@@ -1,10 +1,10 @@
 import { asset } from '@/utils'
 import type {
   BlogPost,
-  CareerMilestone,
   FaqItem,
   LegalSection,
   ServicesMap,
+  StudioHighlight,
   StudioStat,
   TestimonialItem,
   ToolItem,
@@ -13,12 +13,12 @@ import type {
 } from '@/types'
 
 export const siteConfig = {
-  name: 'Rhinox',
-  title: 'Rhinox — Creative Design Studio | Kathmandu, Nepal',
+  name: 'RhinoxLabs',
+  title: 'RhinoxLabs — Creative Design Studio | Kathmandu, Nepal',
   description: 'A Kathmandu-based design partner for sharper digital brands and websites.',
   status: 'Available for New Projects',
   location: 'Kathmandu, Nepal',
-  contactEmail: 'hello@rhinox.com.np',
+  contactEmail: 'hello@rhinoxlabs.com',
 }
 
 export const navigationLinks = [
@@ -116,7 +116,7 @@ export const works: WorkItem[] = [
       'At the close of the project, we delivered a complete brand kit: logo suite, brand guidelines, stationery design, and fully editable Figma files for social and presentation materials. For the website, we handed over a clean build with documentation and a training session for their internal team, marking a new chapter for Archin where design and communication finally spoke the same language.',
     ],
     clientQuote:
-      'Rhinox turned Archin Design Studio’s ideas into a clean brand, perfectly aligned with our vision.',
+      'RhinoxLabs turned Archin Design Studio’s ideas into a clean brand, perfectly aligned with our vision.',
     clientAuthor: 'John Watson',
     clientRole: 'Founder, Archin Design Studio',
   },
@@ -145,7 +145,7 @@ export const works: WorkItem[] = [
       'The final handoff included comprehensive brand guidelines, print-ready packaging templates, and a responsive eCommerce design system built to convert first-time tasters into long-term members.',
     ],
     clientQuote:
-      'Working with Rhinox elevated our packaging and storefront into something collectors immediately recognize.',
+      'Working with RhinoxLabs elevated our packaging and storefront into something collectors immediately recognize.',
     clientAuthor: 'Claire Laurent',
     clientRole: 'Co-founder, Vntnr',
   },
@@ -166,7 +166,7 @@ export const works: WorkItem[] = [
     categoryLabel: 'Website Revamp, Branding',
     dateLabel: '12th March 2024',
     discoveryParagraphs: [
-      'Aeorim approached Rhinox for a full brand refresh and web platform overhaul ahead of their Series A announcement. Their existing digital presence lacked cohesive narrative structure and struggled to showcase multidisciplinary case studies clearly.',
+      'Aeorim approached RhinoxLabs for a full brand refresh and web platform overhaul ahead of their Series A announcement. Their existing digital presence lacked cohesive narrative structure and struggled to showcase multidisciplinary case studies clearly.',
       'Through collaborative sprints with leadership, we streamlined their positioning into an expressive editorial framework highlighting clarity, speed, and measurable product impact.',
     ],
     creationParagraphs: [
@@ -174,7 +174,7 @@ export const works: WorkItem[] = [
       'The result was an agile design system and high-performing website delivered ahead of schedule, driving stronger inbound enterprise inquiries from week one.',
     ],
     clientQuote:
-      'Rhinox brought clarity and pace to our entire revamp—every detail felt purposeful.',
+      'RhinoxLabs brought clarity and pace to our entire revamp—every detail felt purposeful.',
     clientAuthor: 'Marcus Hale',
     clientRole: 'Head of Design, Aeorim',
   },
@@ -213,20 +213,21 @@ export const servicePageCopy: Record<keyof ServicesMap, string> = {
     'Every brand deserves a signature mark. We craft logos that are bold and clear. Let your brand speak without saying a word.',
 }
 
-export const founderBio = {
-  title: 'The Founder',
-  name: 'Sagar Shrestha',
+export const studioProfile = {
+  ghostTitle: 'Who We Are',
+  title: 'Design & Engineering',
+  name: 'RhinoxLabs',
   description:
-    'Sagar Shrestha is a visual designer focused on crafting bold, functional design systems. From Kathmandu, Nepal, he partners with creative teams and startups worldwide to build standout brands and seamless digital experiences — balancing clarity with character while exploring motion design in his spare time.',
-  photo: asset('334394b8da30a606.png'),
-  orbitImage: asset('dca4bb05f0a26b51.png'),
+    'RhinoxLabs is a Kathmandu-based creative technology studio partnering with ambitious startups and product teams worldwide. We unite sharp brand systems, intuitive product UI, and modern frontend engineering — shipping standout digital experiences built for scale.',
+  image: asset('rhinoxlabs-studio.jpg'),
+  orbitImage: asset('rhinoxlabs-seal.svg'),
 }
 
-export const careerMilestones: CareerMilestone[] = [
-  { role: 'Founder at Rhinox (Kathmandu)', period: '2024–Now' },
-  { role: 'Lead Brand Designer at Himal Cloud', period: '2023–2024' },
-  { role: 'Senior Web Designer at Yeti Digital', period: '2018–2023' },
-  { role: 'Visual Designer at Kathmandu Creative', period: '2015–2018' },
+export const studioHighlights: StudioHighlight[] = [
+  { title: 'Brand Systems & Visual Identity', meta: '01 · Strategy' },
+  { title: 'Product UI/UX & Design Architecture', meta: '02 · Systems' },
+  { title: 'Web Platforms & Frontend Engineering', meta: '03 · Build' },
+  { title: 'Async Delivery & Rapid Iteration', meta: '04 · Scale' },
 ]
 
 export const dailyStackTools: ToolItem[] = [
@@ -288,9 +289,9 @@ export const whyChooseUsItems: WhyChooseUsItem[] = [
 
 export const faqItems: FaqItem[] = [
   {
-    question: 'Why Rhinox instead of a full-time designer?',
+    question: 'Why RhinoxLabs instead of a full-time designer?',
     answer:
-      'Rhinox gives you senior design thinking from our Kathmandu studio without the hiring process, overhead, or hand-off friction.',
+      'RhinoxLabs gives you senior design thinking from our Kathmandu studio without the hiring process, overhead, or hand-off friction.',
   },
   {
     question: 'Speed of design delivery?',
@@ -298,7 +299,7 @@ export const faqItems: FaqItem[] = [
       'Pretty quick! Most designs are delivered in 2–3 business days. We prioritize quality without slowing you down.',
   },
   {
-    question: 'What’s the Rhinox progress like?',
+    question: 'What’s the RhinoxLabs progress like?',
     answer:
       'You get a clear project board, direct async updates across timezones, and regular, useful progress milestones.',
   },
@@ -501,7 +502,7 @@ export const privacyPolicySections: LegalSection[] = [
   {
     heading: 'Your Rights',
     paragraphs: [
-      'Your data belongs to you, and you have full control over it. If you’d like to review the personal information we have on file, correct outdated details, or request deletion of your data, reach out anytime at hello@rhinox.com.np — our Kathmandu studio is here to help.',
+      'Your data belongs to you, and you have full control over it. If you’d like to review the personal information we have on file, correct outdated details, or request deletion of your data, reach out anytime at hello@rhinoxlabs.com — our Kathmandu studio is here to help.',
     ],
   },
 ]
@@ -529,7 +530,7 @@ export const termsSections: LegalSection[] = [
   {
     heading: 'Cancellation and Termination',
     paragraphs: [
-      'You may cancel a project at any time, understanding that the initial deposit is non-refundable. If cancellation happens after work has begun, the client will be invoiced for work completed up to that point. Rhinox may terminate a project due to prolonged non-responsiveness or breach of agreed payment terms. All completed work and intellectual property rights remain with Rhinox until payment is settled in full.',
+      'You may cancel a project at any time, understanding that the initial deposit is non-refundable. If cancellation happens after work has begun, the client will be invoiced for work completed up to that point. RhinoxLabs may terminate a project due to prolonged non-responsiveness or breach of agreed payment terms. All completed work and intellectual property rights remain with RhinoxLabs until payment is settled in full.',
     ],
     bullets: [
       'The deposit remains non-refundable',
@@ -546,7 +547,7 @@ export const termsSections: LegalSection[] = [
   {
     heading: 'Let’s Stay Connected',
     paragraphs: [
-      'We believe in open communication and mutual respect. If you have any questions or need clarification about these terms, reach out to us at hello@rhinox.com.np and we’ll be glad to assist.',
+      'We believe in open communication and mutual respect. If you have any questions or need clarification about these terms, reach out to us at hello@rhinoxlabs.com and we’ll be glad to assist.',
     ],
   },
 ]
@@ -555,7 +556,7 @@ export const tickers = {
   heroOrange: ['Website Design', 'Brand Design', 'Logo Design'],
   heroDark: ['Kathmandu, Nepal', '10 Years of Experience', 'Over 100 Customers'],
   services: ['Brand Design', 'Website Design', 'Logo Design'],
-  contactEmail: ['hello@rhinox.com.np', 'hello@rhinox.com.np', 'hello@rhinox.com.np'],
+  contactEmail: ['hello@rhinoxlabs.com', 'hello@rhinoxlabs.com', 'hello@rhinoxlabs.com'],
 }
 
 export const footerLinks = {

@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import type { FormEvent } from 'react';
 import { SocialLinks } from '@/components/common';
-import { founderBio } from '@/data';
+import { studioProfile } from '@/data';
 import { FaqSection } from '@/sections';
 import { asset } from '@/utils';
 
@@ -139,13 +139,13 @@ export const ContactPage = () => {
               <div className="about-portrait-frame">
                 <img
                   src={asset('ref/contact-portrait.png')}
-                  alt={`${founderBio.name} studio portrait`}
+                  alt={`${studioProfile.name} studio showcase`}
                   className="about-portrait-img"
                 />
                 <SocialLinks className="contact-social-row-right" />
               </div>
               <img
-                src={founderBio.orbitImage}
+                src={studioProfile.orbitImage}
                 alt=""
                 className="contact-portrait-seal-left"
                 aria-hidden="true"

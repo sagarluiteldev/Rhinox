@@ -57,7 +57,7 @@ export const Header = () => {
         <div className="header-row">
           <Link to="/" className="brand-wordmark" aria-label={`${siteConfig.name} home`}>
             <img
-              src={asset('rhinox-mark.svg')}
+              src={asset('rhinoxlabs-mark.svg')}
               alt=""
               className="brand-logo-mark"
               aria-hidden="true"
