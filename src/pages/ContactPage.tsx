@@ -135,12 +135,12 @@ export const ContactPage = () => {
               </p>
             </form>
 
-            <div className="about-portrait-wrap">
-              <div className="about-portrait-frame">
+            <div className="about-media-wrap">
+              <div className="about-media-frame">
                 <img
-                  src={asset('ref/contact-portrait.png')}
+                  src={asset('contact/studio-showcase.png')}
                   alt={`${studioProfile.name} studio showcase`}
-                  className="about-portrait-img"
+                  className="about-media-img"
                 />
                 <SocialLinks className="contact-social-row-right" />
               </div>

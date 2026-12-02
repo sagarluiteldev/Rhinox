@@ -1,10 +1,7 @@
 import { Arrow, SubpageHero } from '@/components/common';
-import { servicePageCopy, services } from '@/data';
+import { serviceNames, servicePageCopy, services } from '@/data';
 import { ContactSection, FaqSection, WhyChooseUsSection } from '@/sections';
-import type { ServiceName } from '@/types';
 import { Link } from '@/utils';
-
-const SERVICE_LIST: ServiceName[] = ['Web Design', 'Brand Design', 'Logo Design'];
 
 export const ServicesPage = () => (
   <>
@@ -16,7 +13,7 @@ export const ServicesPage = () => (
 
     <section className="services-breakdown-section" aria-label="Service Offerings">
       <div className="container services-breakdown-list">
-        {SERVICE_LIST.map((name) => {
+        {serviceNames.map((name) => {
           const service = services[name];
           return (
             <article key={name} className="service-breakdown-card" data-reveal>

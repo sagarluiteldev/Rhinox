@@ -1,10 +1,8 @@
 import { useRef, useState } from 'react';
 import type { KeyboardEvent } from 'react';
 import { SectionHeading } from '@/components/common';
-import { services } from '@/data';
+import { serviceNames, services } from '@/data';
 import type { ServiceName } from '@/types';
-
-const SERVICE_NAMES: ServiceName[] = ['Web Design', 'Brand Design', 'Logo Design'];
 
 export const ServicesSection = () => {
   const [activeTab, setActiveTab] = useState<ServiceName>('Web Design');
@@ -13,21 +11,21 @@ export const ServicesSection = () => {
 
   const handleKeyDown = (event: KeyboardEvent<HTMLButtonElement>, index: number) => {
     let nextIndex: number | null = null;
-    if (event.key === 'ArrowRight') nextIndex = (index + 1) % SERVICE_NAMES.length;
+    if (event.key === 'ArrowRight') nextIndex = (index + 1) % serviceNames.length;
     else if (event.key === 'ArrowLeft')
-      nextIndex = (index - 1 + SERVICE_NAMES.length) % SERVICE_NAMES.length;
+      nextIndex = (index - 1 + serviceNames.length) % serviceNames.length;
     else if (event.key === 'Home') nextIndex = 0;
-    else if (event.key === 'End') nextIndex = SERVICE_NAMES.length - 1;
+    else if (event.key === 'End') nextIndex = serviceNames.length - 1;
 
     if (nextIndex !== null) {
       event.preventDefault();
-      const nextName = SERVICE_NAMES[nextIndex];
+      const nextName = serviceNames[nextIndex];
       setActiveTab(nextName);
       tabRefs.current[nextIndex]?.focus();
     }
   };
 
-  const activeIdx = SERVICE_NAMES.indexOf(activeTab);
+  const activeIdx = serviceNames.indexOf(activeTab);
 
   return (
     <section className="services-section" id="services" aria-labelledby="services-heading">
@@ -41,7 +39,7 @@ export const ServicesSection = () => {
         />
 
         <div className="services-tabs-bar" role="tablist" aria-label="Design Services">
-          {SERVICE_NAMES.map((name, idx) => {
+          {serviceNames.map((name, idx) => {
             const isSelected = activeTab === name;
             return (
               <button

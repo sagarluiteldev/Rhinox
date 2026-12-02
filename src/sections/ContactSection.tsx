@@ -111,7 +111,7 @@ export const ContactSection = () => {
               >
                 <span>{siteConfig.contactEmail}</span>
                 <img
-                  src={asset('e99ff098e8998706.svg')}
+                  src={asset('brand/star-spark.svg')}
                   alt=""
                   className="contact-marquee-star"
                   aria-hidden="true"

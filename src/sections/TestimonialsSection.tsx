@@ -33,10 +33,10 @@ export const TestimonialsSection = () => {
             loop
             muted
             playsInline
-            poster={asset('stats-bg.png')}
+            poster={asset('backgrounds/stats-bg.png')}
             aria-hidden="true"
           >
-            <source src={asset('stats-video.mp4')} type="video/mp4" />
+            <source src={asset('backgrounds/stats-video.mp4')} type="video/mp4" />
           </video>
           <div className="stats-scrim" aria-hidden="true" />
 
@@ -82,7 +82,7 @@ export const TestimonialsSection = () => {
                 onClick={handlePrev}
               >
                 <img
-                  src={asset('ref/arrow-left.svg')}
+                  src={asset('brand/arrow-left.svg')}
                   alt=""
                   className="testimonial-arrow-img"
                   aria-hidden="true"
@@ -95,7 +95,7 @@ export const TestimonialsSection = () => {
                 onClick={handleNext}
               >
                 <img
-                  src={asset('ref/arrow-right.svg')}
+                  src={asset('brand/arrow-right.svg')}
                   alt=""
                   className="testimonial-arrow-img"
                   aria-hidden="true"

@@ -174,7 +174,7 @@
 .work-card-noise {
   position: absolute;
   inset: 0;
-  background-image: url('/assets/ref/work-noise.png');
+  background-image: url('/assets/backgrounds/work-noise.png');
   background-repeat: repeat;
   opacity: 0.14;
   mix-blend-mode: overlay;
@@ -302,7 +302,7 @@
 }
 
 /* ==========================================================================
-   WHY CHOOSE US CARDS (2x2 FIERY DARK CARDS MATCHING PREMIUM STYLE)
+   WHY CHOOSE US CARDS (2x2 FIERY DARK CARDS)
    ========================================================================== */
 
 .why-us-grid {
@@ -329,7 +329,7 @@
   background-color: #160c07;
   background-image:
     linear-gradient(135deg, rgba(18, 12, 10, 0.48) 0%, rgba(18, 12, 10, 0.25) 100%),
-    url('/assets/60361ee543b8ab4a.png');
+    url('/assets/backgrounds/why-us-bg.png');
   background-size: cover;
   background-position: center;
 }

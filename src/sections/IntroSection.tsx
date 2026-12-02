@@ -12,7 +12,7 @@ export const IntroSection = () => {
       <div className="container">
         <div className="intro-hello-wrap">
           <img
-            src={asset('1bffd5bd880c5b80.svg')}
+            src={asset('brand/hello-badge.svg')}
             alt="Hello"
             className="intro-hello-img"
           />

@@ -7,15 +7,15 @@ export const AboutSection = () => (
 
     <div className="container">
       <div className="about-grid">
-        <div className="about-portrait-wrap" data-reveal>
-          <div className="about-portrait-frame">
+        <div className="about-media-wrap" data-reveal>
+          <div className="about-media-frame">
             <img
               src={studioProfile.image}
               alt={`${studioProfile.name} studio showcase`}
-              className="about-portrait-img"
+              className="about-media-img"
               loading="lazy"
             />
-            <div className="about-portrait-frost" aria-hidden="true" />
+            <div className="about-media-frost" aria-hidden="true" />
             <SocialLinks className="portrait-social-row" />
           </div>
 
@@ -29,15 +29,15 @@ export const AboutSection = () => (
 
         <div className="about-bio-col" data-reveal>
           <div>
-            <h3 className="about-founder-title">{studioProfile.title}</h3>
-            <p className="about-founder-copy">{studioProfile.description}</p>
+            <h3 className="about-studio-title">{studioProfile.title}</h3>
+            <p className="about-studio-copy">{studioProfile.description}</p>
           </div>
 
-          <ul className="career-list" aria-label="Studio Capabilities">
+          <ul className="studio-pillars-list" aria-label="Studio Capabilities">
             {studioHighlights.map((item) => (
-              <li key={item.title} className="career-row">
-                <span className="career-role">{item.title}</span>
-                <span className="career-period">{item.meta}</span>
+              <li key={item.title} className="studio-pillar-row">
+                <span className="studio-pillar-title">{item.title}</span>
+                <span className="studio-pillar-meta">{item.meta}</span>
               </li>
             ))}
           </ul>

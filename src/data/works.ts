@@ -1,0 +1,92 @@
+import { asset } from '@/utils';
+import type { WorkItem } from '@/types';
+
+export const works: WorkItem[] = [
+  {
+    slug: 'archin',
+    index: '01',
+    name: 'Archin',
+    headlineTail: 'Design Studio',
+    year: '2025',
+    role: 'Lead Designer',
+    services: ['Website Design', 'Product Design', 'Branding', 'Development'],
+    text: 'We’ve helped businesses across industries achieve their goals. Here are some of our selected works.',
+    background: asset('works/archin-bg.png'),
+    cover: asset('works/archin-cover.png'),
+    heroImage: asset('works/archin-hero.png'),
+    detailImage: asset('works/archin-detail.png'),
+    reviewImage: asset('works/archin-review.png'),
+    categoryLabel: 'Website Design, Branding',
+    dateLabel: '30th May 2025',
+    discoveryParagraphs: [
+      'We began with an in-depth discovery phase, which included a brand audit, competitor research, and collaborative workshops with the studio’s co-founders. Through this process, we uncovered their desire for a calm, structured identity that echoes their architectural way of approach. Together we defined the tone and mood of the brand as clean, grounded, and sophisticated. We then mapped out design directions rooted in architectural geometries, timeless typography, and refined earthy color palettes.',
+      'It became evident that their brand needed to be quiet, intelligent, and structured—mirroring the way they approach spatial design. We built a strategy around a concept we called “Architectural Presence”: a blend of clarity, restraint, and identity. This helped steer the direction for both branding and digital design decisions, setting a strong conceptual backbone for all creative work ahead.',
+    ],
+    creationParagraphs: [
+      'The branding phase was rooted in simplicity with intention. We created minimal yet distinctive logomarks that subtly referenced drafting symbols and spatial structure. The logotype used custom letterforms to communicate precision and uniqueness, while the visual systems incorporated grid layouts, white space, and neutral tones to reflect their architectural philosophy.',
+      'At the close of the project, we delivered a complete brand kit: logo suite, brand guidelines, stationery design, and fully editable Figma files for social and presentation materials. For the website, we handed over a clean build with documentation and a training session for their internal team, marking a new chapter for Archin where design and communication finally spoke the same language.',
+    ],
+    clientQuote:
+      'RhinoxLabs turned Archin Design Studio’s ideas into a clean brand, perfectly aligned with our vision.',
+    clientAuthor: 'John Watson',
+    clientRole: 'Founder, Archin Design Studio',
+  },
+  {
+    slug: 'vntnr',
+    index: '02',
+    name: 'Vntnr',
+    headlineTail: 'Wine Merchant',
+    year: '2018',
+    role: 'Logo Designer',
+    services: ['Designing', 'Branding', 'Redesigning', 'Development'],
+    text: 'We’ve partnered with businesses across various industries to help them achieve their goals.',
+    background: asset('works/vntnr-bg.png'),
+    cover: asset('works/vntnr-cover.png'),
+    heroImage: asset('works/vntnr-bg.png'),
+    detailImage: asset('works/vntnr-detail.png'),
+    reviewImage: asset('testimonials/client-2.png'),
+    categoryLabel: 'Branding, eCommerce',
+    dateLabel: '14th October 2024',
+    discoveryParagraphs: [
+      'Vntnr needed an identity and digital storefront capable of translating small-batch wine craftsmanship into a modern direct-to-consumer experience. Through tasting-room interviews and packaging audits, we mapped how collectors explore provenance, vintage notes, and subscriptions.',
+      'We centered the creative strategy around tactile editorial typography and warm cellar tones—balancing heritage credibility with effortless online discovery and recurring club checkout.',
+    ],
+    creationParagraphs: [
+      'We crafted a sharp geometric wordmark paired with structured tasting cards, custom bottle labels, and modular digital merchandising blocks designed for seasonal releases.',
+      'The final handoff included comprehensive brand guidelines, print-ready packaging templates, and a responsive eCommerce design system built to convert first-time tasters into long-term members.',
+    ],
+    clientQuote:
+      'Working with RhinoxLabs elevated our packaging and storefront into something collectors immediately recognize.',
+    clientAuthor: 'Claire Laurent',
+    clientRole: 'Co-founder, Vntnr',
+  },
+  {
+    slug: 'aeorim',
+    index: '03',
+    name: 'Aeorim',
+    headlineTail: 'Visual Identity',
+    year: '2023',
+    role: 'Website Designer',
+    services: ['Branding', 'Revamp', 'Development', 'Designing'],
+    text: 'We’ve collaborated with companies from diverse sectors to turn their visions into reality.',
+    background: asset('works/aeorim-bg.png'),
+    cover: asset('works/aeorim-cover.png'),
+    heroImage: asset('works/aeorim-bg.png'),
+    detailImage: asset('works/aeorim-detail.png'),
+    reviewImage: asset('testimonials/client-3.png'),
+    categoryLabel: 'Website Revamp, Branding',
+    dateLabel: '12th March 2024',
+    discoveryParagraphs: [
+      'Aeorim approached RhinoxLabs for a full brand refresh and web platform overhaul ahead of their Series A announcement. Their existing digital presence lacked cohesive narrative structure and struggled to showcase multidisciplinary case studies clearly.',
+      'Through collaborative sprints with leadership, we streamlined their positioning into an expressive editorial framework highlighting clarity, speed, and measurable product impact.',
+    ],
+    creationParagraphs: [
+      'We rebuilt the typography hierarchy, motion language, and portfolio templates from the ground up—introducing warm terracotta accents against crisp neutral surfaces for immediate visual distinction.',
+      'The result was an agile design system and high-performing website delivered ahead of schedule, driving stronger inbound enterprise inquiries from week one.',
+    ],
+    clientQuote:
+      'RhinoxLabs brought clarity and pace to our entire revamp—every detail felt purposeful.',
+    clientAuthor: 'Marcus Hale',
+    clientRole: 'Head of Design, Aeorim',
+  },
+];

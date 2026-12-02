@@ -8,7 +8,7 @@ export const BannerSection = () => {
     <section className="banner-section" aria-label="Portfolio Showcase & Tech Stack">
       <div className="banner-frame">
         <img
-          src={asset('dT5S1njJpyHvznBNeTmMAwfBcqQ.png')}
+          src={asset('brand/banner-showcase.png')}
           alt="RhinoxLabs design showcase collage"
           className="banner-img"
           decoding="sync"
