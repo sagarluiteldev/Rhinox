@@ -34,16 +34,7 @@ export const HeroSection = () => {
               fetchPriority="high"
             />
           </span>{' '}
-          About{' '}
-          <span className="hero-insert hero-insert--3" aria-hidden="true">
-            <img
-              src={heroAvatars[2]}
-              alt=""
-              className="hero-insert-img"
-              decoding="sync"
-              fetchPriority="high"
-            />
-          </span>
+          About
         </h1>
 
         <p className="hero-subtitle">{siteConfig.description}</p>

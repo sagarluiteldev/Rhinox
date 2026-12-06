@@ -18,9 +18,8 @@ export const navigationLinks = [
 ];
 
 export const heroAvatars = [
-  asset('hero/pill-studio.png'),
-  asset('hero/pill-craft.png'),
-  asset('hero/pill-kathmandu.png'),
+  asset('hero/pill-mobile.jpg'),
+  asset('hero/pill-tablet.jpg'),
 ];
 
 export const clientLogos = [

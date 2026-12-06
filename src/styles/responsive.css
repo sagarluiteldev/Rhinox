@@ -219,6 +219,10 @@
     border-radius: 20px;
   }
 
+  .banner-video {
+    clip-path: inset(0 round 20px);
+  }
+
   .banner-controls {
     right: 12px;
     bottom: 12px;

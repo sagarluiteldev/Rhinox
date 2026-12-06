@@ -121,10 +121,6 @@
   animation: heroPillIn 0.58s cubic-bezier(0.22, 1, 0.36, 1) 0.27s both;
 }
 
-.hero-insert--3 {
-  animation: heroPillIn 0.58s cubic-bezier(0.22, 1, 0.36, 1) 0.34s both;
-}
-
 .hero-insert-img {
   width: 100%;
   height: 100%;
@@ -155,7 +151,8 @@
   aspect-ratio: 16 / 9;
   border-radius: var(--radius-card);
   overflow: hidden;
-  background-color: #161616;
+  isolation: isolate;
+  background-color: transparent;
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.14);
   animation: heroBannerRise 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.32s both;
 }
@@ -165,6 +162,8 @@
   height: 100%;
   object-fit: cover;
   display: block;
+  border-radius: inherit;
+  clip-path: inset(0 round var(--radius-card));
 }
 
 .banner-controls {
