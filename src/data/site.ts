@@ -1,5 +1,7 @@
 import { asset } from '@/utils';
 
+const CONTACT_EMAIL = 'labsrhinox@gmail.com';
+
 export const siteConfig = {
   name: 'RhinoxLabs',
   title: 'RhinoxLabs | From Sketch to Design, Development & Deployment',
@@ -7,8 +9,26 @@ export const siteConfig = {
     'A Kathmandu studio taking digital products from first sketch and brand design to full stack development and live deployment.',
   status: 'Available for New Projects',
   location: 'Kathmandu, Nepal',
-  contactEmail: 'hello@rhinoxlabs.com',
+  contactEmail: CONTACT_EMAIL,
 };
+
+export const socialLinks = [
+  {
+    label: 'Facebook',
+    href: 'https://www.facebook.com/share/1LsK7x9SZR/?mibextid=wwXIfr',
+    icon: 'facebook',
+  },
+  {
+    label: 'Instagram',
+    href: 'https://www.instagram.com/rhinoxlabs?gwpx=MWg2cTF0ZWxxZ2x5Nw%3D%3D&utm_source=qr',
+    icon: 'instagram',
+  },
+  {
+    label: 'Threads',
+    href: 'https://www.threads.com/@rhinoxlabs?igshid=NTc4MTIwNjQ2YQ==',
+    icon: 'threads',
+  },
+] as const;
 
 export const navigationLinks = [
   { label: 'Works', href: '/works' },
@@ -46,7 +66,7 @@ export const tickers = {
   heroOrange: ['First Sketch', 'Product & Brand Design', 'Full Stack Development', 'Live Deployment'],
   heroDark: ['Kathmandu, Nepal', 'Design, Build & Deploy', 'Over 20 Customers'],
   services: ['Product Design', 'Web Design', 'Logo Design'],
-  contactEmail: ['hello@rhinoxlabs.com', 'hello@rhinoxlabs.com', 'hello@rhinoxlabs.com'],
+  contactEmail: [CONTACT_EMAIL, CONTACT_EMAIL, CONTACT_EMAIL],
 };
 
 export const footerLinks = {
@@ -56,11 +76,7 @@ export const footerLinks = {
     { label: 'Services', href: '/services' },
     { label: 'Blog', href: '/blog' },
   ],
-  social: [
-    { label: 'Twitter(X)', href: 'https://x.com/' },
-    { label: 'LinkedIn', href: 'https://linkedin.com/' },
-    { label: 'Dribbble', href: 'https://dribbble.com/' },
-  ],
+  social: socialLinks,
   legals: [
     { label: 'Privacy Policy', href: '/privacy-policy' },
     { label: 'Terms of Service', href: '/terms-and-condition' },

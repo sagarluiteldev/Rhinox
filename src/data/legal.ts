@@ -1,4 +1,5 @@
 import type { LegalSection } from '@/types';
+import { siteConfig } from './site';
 
 export const privacyPolicySections: LegalSection[] = [
   {
@@ -39,7 +40,7 @@ export const privacyPolicySections: LegalSection[] = [
   {
     heading: 'Your Rights',
     paragraphs: [
-      'Your data belongs to you, and you have full control over it. If you would like to review the personal information we have on file, correct outdated details, or request deletion of your data, reach out anytime at hello@rhinoxlabs.com. Our Kathmandu studio is here to help.',
+      `Your data belongs to you, and you have full control over it. If you would like to review the personal information we have on file, correct outdated details, or request deletion of your data, reach out anytime at ${siteConfig.contactEmail}. Our Kathmandu studio is here to help.`,
     ],
   },
 ];
@@ -84,7 +85,7 @@ export const termsSections: LegalSection[] = [
   {
     heading: 'Let’s Stay Connected',
     paragraphs: [
-      'We believe in open communication and mutual respect. If you have any questions or need clarification about these terms, reach out to us at hello@rhinoxlabs.com and we’ll be glad to assist.',
+      `We believe in open communication and mutual respect. If you have any questions or need clarification about these terms, reach out to us at ${siteConfig.contactEmail} and we’ll be glad to assist.`,
     ],
   },
 ];

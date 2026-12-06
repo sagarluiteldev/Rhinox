@@ -138,8 +138,8 @@ export const ContactPage = () => {
             <div className="about-media-wrap">
               <div className="about-media-frame">
                 <img
-                  src={asset('contact/studio-showcase.png')}
-                  alt={`${studioProfile.name} studio showcase`}
+                  src={asset('contact/rhinoxlabs-card.jpg')}
+                  alt={`${studioProfile.name} business card showcase`}
                   className="about-media-img"
                 />
                 <SocialLinks className="contact-social-row-right" />
