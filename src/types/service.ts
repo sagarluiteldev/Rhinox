@@ -6,6 +6,6 @@ export interface ServiceDetail {
   timeline?: string
 }
 
-export type ServiceName = 'Web Design' | 'Brand Design' | 'Logo Design'
+export type ServiceName = 'Web Design' | 'Product Design' | 'Logo Design'
 
 export type ServicesMap = Record<ServiceName, ServiceDetail>

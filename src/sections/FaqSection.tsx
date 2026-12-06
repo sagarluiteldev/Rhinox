@@ -38,7 +38,28 @@ export const FaqSection = () => {
             >
               <span className="faq-question">{item.question}</span>
               <span className="faq-toggle-icon" aria-hidden="true">
-                {isOpen ? '−' : '+'}
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 14 14"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M2.5 7H11.5"
+                    stroke="currentColor"
+                    strokeWidth="1.75"
+                    strokeLinecap="round"
+                  />
+                  {!isOpen ? (
+                    <path
+                      d="M7 2.5V11.5"
+                      stroke="currentColor"
+                      strokeWidth="1.75"
+                      strokeLinecap="round"
+                    />
+                  ) : null}
+                </svg>
               </span>
             </button>
 
@@ -60,7 +81,7 @@ export const FaqSection = () => {
           id="faq-heading"
           kicker="(FAQs)"
           title="Your Questions, Answered"
-          subtitle="Here are answers to the most common questions clients usually ask before starting a project with me."
+          subtitle="Here are answers to the most common questions teams ask before taking a project from sketch to live launch with us."
           variant="solid"
         />
 

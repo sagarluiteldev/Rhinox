@@ -10,8 +10,8 @@ export const AboutPage = () => (
   <>
     <SubpageHero
       kicker="(About Studio)"
-      title="Designing Clarity for Bold Brands"
-      subtitle="Based in Kathmandu, Nepal, RhinoxLabs partners with founders and product teams worldwide to craft memorable websites, identities, and digital systems."
+      title="From First Sketch to Live Deployment"
+      subtitle="Based in Kathmandu, Nepal, RhinoxLabs partners with founders and product teams worldwide, taking ideas from early sketches and brand design through full stack development and deployment."
     />
 
     <AboutSection />

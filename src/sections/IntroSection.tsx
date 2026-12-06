@@ -2,7 +2,7 @@ import { capabilities } from '@/data';
 import { asset } from '@/utils';
 
 const INTRO_COPY =
-  'We’re a creative design studio shaping brands and websites that stand out, speak clearly, and deliver real impact.';
+  'From first sketch and product design to clean engineering and live deployment, we build brands and digital products made to ship.';
 
 export const IntroSection = () => {
   const words = INTRO_COPY.split(' ');

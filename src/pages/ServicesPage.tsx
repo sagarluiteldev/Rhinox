@@ -8,7 +8,7 @@ export const ServicesPage = () => (
     <SubpageHero
       kicker="(Services)"
       title="What We Do"
-      subtitle="Focused creative services designed to take startups from rough vision to standout digital presence."
+      subtitle="Complete creative and engineering services, taking products from first sketch and brand design to full stack development and live deployment."
     />
 
     <section className="services-breakdown-section" aria-label="Service Offerings">

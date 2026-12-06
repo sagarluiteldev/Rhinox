@@ -1,4 +1,3 @@
-import { asset } from '@/utils';
 import type { StudioStat, TestimonialItem } from '@/types';
 
 export const testimonials: TestimonialItem[] = [
@@ -6,33 +5,27 @@ export const testimonials: TestimonialItem[] = [
     index: '01',
     total: '03',
     quote:
-      '"Sagar turned our ideas into a sharp, clean brand. Fast, easy, and right on point."',
+      '"Rhinox took our idea from early sketches all the way to a live website without missing a detail."',
     author: 'Sujata Karki',
-    role: 'Co-founder, HimalTech',
-    image: asset('testimonials/client-1.png'),
   },
   {
     index: '02',
     total: '03',
     quote:
-      '"Clear, thoughtful, and fast — Sagar made the whole process effortless."',
+      '"Thoughtful design, reliable engineering, and fast communication at every step. Launch day felt effortless."',
     author: 'Rohan Basnet',
-    role: 'Creative Director, Patan Studio',
-    image: asset('testimonials/client-2.png'),
   },
   {
     index: '03',
     total: '03',
     quote:
-      '"Smart design, smooth delivery. Sagar is great to work with."',
+      '"Working with Rhinox gave our brand a sharp identity and a smooth production rollout right on schedule."',
     author: 'Dipesh Thapa',
-    role: 'Product Manager, Pokhara Labs',
-    image: asset('testimonials/client-3.png'),
   },
 ];
 
 export const studioStats: StudioStat[] = [
-  { value: '100', suffix: '+', label: 'Finalized Projects' },
+  { value: '10', suffix: '+', label: 'Finished Projects' },
   { value: '98', suffix: '%', label: 'Client satisfaction rate' },
-  { value: '1', suffix: 'M', label: 'Gross Revenue' },
+  { value: '100', suffix: '%', label: 'Custom Built' },
 ];

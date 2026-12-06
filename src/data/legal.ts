@@ -5,7 +5,7 @@ export const privacyPolicySections: LegalSection[] = [
     heading: 'Information We Collect',
     updated: 'Last Updated: 30th May 2025',
     paragraphs: [
-      'We collect only the information necessary to provide you with the best service experience. This includes details you share with us voluntarily such as your name, email, phone number, and project-related information — as well as limited technical data like your IP address and browsing activity collected through cookies for analytics purposes.',
+      'We collect only the information necessary to provide you with the best service experience. This includes details you share with us voluntarily such as your name, email, phone number, and project information, as well as limited technical data like your IP address and browsing activity collected through cookies for analytics purposes.',
     ],
     bullets: [
       'Basic contact info (name, email, phone) when you reach out',
@@ -26,9 +26,9 @@ export const privacyPolicySections: LegalSection[] = [
     ],
   },
   {
-    heading: 'Third-Party Services',
+    heading: 'Third Party Services',
     paragraphs: [
-      'To operate efficiently and deliver the best service possible, we occasionally use reputable third-party tools such as analytics, cloud project management platforms, email providers, and secure payment gateways. They are only given access to the data necessary for their service and are contractually obligated to protect it.',
+      'To operate efficiently and deliver the best service possible, we occasionally use reputable third party tools such as analytics, cloud project management platforms, email providers, and secure payment gateways. They are only given access to the data necessary for their service and are contractually obligated to protect it.',
     ],
     bullets: [
       'Google Analytics (for website insights)',
@@ -39,7 +39,7 @@ export const privacyPolicySections: LegalSection[] = [
   {
     heading: 'Your Rights',
     paragraphs: [
-      'Your data belongs to you, and you have full control over it. If you’d like to review the personal information we have on file, correct outdated details, or request deletion of your data, reach out anytime at hello@rhinoxlabs.com — our Kathmandu studio is here to help.',
+      'Your data belongs to you, and you have full control over it. If you would like to review the personal information we have on file, correct outdated details, or request deletion of your data, reach out anytime at hello@rhinoxlabs.com. Our Kathmandu studio is here to help.',
     ],
   },
 ];
@@ -61,16 +61,16 @@ export const termsSections: LegalSection[] = [
   {
     heading: 'Payments and Invoicing',
     paragraphs: [
-      'We operate with transparency and fairness when it comes to payments. Most projects require an initial advance payment—typically 30% to 50%—before work begins. The remaining balance is due upon final delivery of assets or completion of agreed project milestones.',
+      'We operate with transparency and fairness when it comes to payments. Most projects require an initial advance payment, typically 30% to 50%, before work begins. The remaining balance is due upon final delivery of assets or completion of agreed project milestones.',
     ],
   },
   {
     heading: 'Cancellation and Termination',
     paragraphs: [
-      'You may cancel a project at any time, understanding that the initial deposit is non-refundable. If cancellation happens after work has begun, the client will be invoiced for work completed up to that point. RhinoxLabs may terminate a project due to prolonged non-responsiveness or breach of agreed payment terms. All completed work and intellectual property rights remain with RhinoxLabs until payment is settled in full.',
+      'You may cancel a project at any time, understanding that the initial deposit is nonrefundable. If cancellation happens after work has begun, the client will be invoiced for work completed up to that point. RhinoxLabs may terminate a project due to prolonged inactivity or breach of agreed payment terms. All completed work and intellectual property rights remain with RhinoxLabs until payment is settled in full.',
     ],
     bullets: [
-      'The deposit remains non-refundable',
+      'The deposit remains nonrefundable',
       'You will be invoiced for work completed up to the point of cancellation',
       'You will not have rights to use unfinished or unpaid creative materials',
     ],
@@ -78,7 +78,7 @@ export const termsSections: LegalSection[] = [
   {
     heading: 'Confidentiality',
     paragraphs: [
-      'We understand that during a project you may share private business information, creative ideas, or strategic materials with us. We treat all such information as strictly confidential and are happy to sign a mutual Non-Disclosure Agreement (NDA) whenever needed.',
+      'We understand that during a project you may share private business information, creative ideas, or strategic materials with us. We treat all such information as strictly confidential and are happy to sign a mutual confidentiality agreement (NDA) whenever needed.',
     ],
   },
   {

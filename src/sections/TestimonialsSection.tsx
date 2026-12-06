@@ -33,10 +33,9 @@ export const TestimonialsSection = () => {
             loop
             muted
             playsInline
-            poster={asset('backgrounds/stats-bg.png')}
             aria-hidden="true"
           >
-            <source src={asset('backgrounds/stats-video.mp4')} type="video/mp4" />
+            <source src={asset('backgrounds/stats-bg.webm')} type="video/webm" />
           </video>
           <div className="stats-scrim" aria-hidden="true" />
 
@@ -53,12 +52,16 @@ export const TestimonialsSection = () => {
 
         {/* Client Quote Carousel Card */}
         <div className="testimonial-card" data-reveal>
-          <img
-            src={current.image}
-            alt=""
-            className="testimonial-bg-img"
+          <video
+            className="testimonial-bg-media"
+            autoPlay
+            loop
+            muted
+            playsInline
             aria-hidden="true"
-          />
+          >
+            <source src={asset('backgrounds/testimonials-bg.webm')} type="video/webm" />
+          </video>
           <div className="testimonial-scrim" aria-hidden="true" />
 
           <div className="testimonial-top">
@@ -71,7 +74,6 @@ export const TestimonialsSection = () => {
             <div>
               <blockquote className="testimonial-quote">{current.quote}</blockquote>
               <p className="testimonial-author-name">{current.author}</p>
-              <p className="testimonial-author-role">{current.role}</p>
             </div>
 
             <div className="testimonial-nav">

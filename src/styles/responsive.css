@@ -219,9 +219,13 @@
     border-radius: 20px;
   }
 
-  .banner-audio-toggle {
+  .banner-controls {
     right: 12px;
     bottom: 12px;
+    gap: 6px;
+  }
+
+  .banner-control-btn {
     min-height: 44px;
     min-width: 44px;
     padding: 10px 14px;
@@ -316,6 +320,11 @@
   .stat-value {
     font-size: 56px;
     line-height: 56px;
+  }
+
+  .stat-label {
+    font-size: 16px;
+    line-height: 22px;
   }
 
   .testimonial-bottom {

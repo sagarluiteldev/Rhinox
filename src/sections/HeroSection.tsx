@@ -24,7 +24,7 @@ export const HeroSection = () => {
               fetchPriority="high"
             />
           </span>{' '}
-          Brands That Are Worth Talking{' '}
+          Products &amp; Brands Worth Talking{' '}
           <span className="hero-insert hero-insert--2" aria-hidden="true">
             <img
               src={heroAvatars[1]}

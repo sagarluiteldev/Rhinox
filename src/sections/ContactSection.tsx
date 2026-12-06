@@ -95,7 +95,7 @@ export const ContactSection = () => {
 
             <p className="contact-status" role="status" aria-live="polite">
               {submitted
-                ? 'Thanks for reaching out — we will reply within one business day.'
+                ? 'Thanks for reaching out. We will reply within one business day.'
                 : ''}
             </p>
           </form>

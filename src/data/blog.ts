@@ -11,41 +11,41 @@ export const blogPosts: BlogPost[] = [
     categoryLabel: 'Website Design, Development',
     dateLabel: '30th May 2025',
     heroExcerpt:
-      'Design isn’t just about looking good — it’s about guiding action, building trust, and communicating value in milliseconds.',
+      'Design is not just about looking good; it is about guiding action, building trust, and communicating value in milliseconds.',
     detailImage: asset('blog/post-detail.png'),
     sections: [
       {
         heading: 'Bridging Design & Development',
         paragraphs: [
-          'Design and development aren’t separate silos — they’re two sides of the same creative process. When these teams collaborate from the start, magic happens: visuals that are not just beautiful but built to perform. We approach every engagement with shared language, mutual respect, and early alignment around tokens, spacing, and dev-ready component architecture.',
-          'Structured workflows reduce revisions, eliminate disconnect, and speed up delivery. Because when design understands engineering constraints — and engineering understands design intent — everyone wins.',
+          'Design and development are not separate silos; they are two sides of the same creative process. When these teams collaborate from the start, visuals are not just beautiful, they are built to perform. We approach every engagement with shared language, mutual respect, and early alignment around tokens, spacing, and ready to build component architecture.',
+          'Structured workflows reduce revisions, eliminate disconnect, and speed up delivery. Because when design understands engineering constraints, and engineering understands design intent, everyone wins.',
         ],
       },
       {
         heading: 'Creation & Deliverables',
         paragraphs: [
           'This guide is for the hybrids: the teams who think in editorial proportions and responsive breakpoints at once. Too often, creative concepts get watered down during the build phase. Shared design systems, atomic components, and collaborative tooling prevent that drift.',
-          'By aligning typography tokens, spacing scales, and interaction specs before production handoff, teams ship pixel-faithful experiences without sacrificing velocity.',
+          'By aligning typography tokens, spacing scales, and interaction specs before production handoff, teams ship faithful experiences without sacrificing velocity.',
         ],
       },
       {
         heading: 'Deploy & Deliverables',
         paragraphs: [
-          'The handoff shouldn’t be the most painful part of a project. Clear naming conventions, tokenized spacing, and interactive state previews create a seamless bridge from idea to live production.',
+          'The handoff should not be the most painful part of a project. Clear naming conventions, tokenized spacing, and interactive state previews create a seamless bridge from idea to live production.',
         ],
       },
     ],
   },
   {
     slug: 'high-performance-website',
-    title: 'High-Performance Website',
+    title: 'High Performance Website',
     subtitle: 'Principles dev should build with',
     readTime: '3 Min Read',
     image: asset('blog/post-2.png'),
     categoryLabel: 'Performance, Engineering',
     dateLabel: '18th May 2025',
     heroExcerpt:
-      'Speed is a visual feature. How typography restraint, compositor-only motion, and clean asset pipelines transform user perception.',
+      'Speed is a visual feature. How typography restraint, compositor motion, and clean asset pipelines transform user perception.',
     detailImage: asset('blog/post-detail.png'),
     sections: [
       {
@@ -57,7 +57,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: 'Motion Without Jank',
         paragraphs: [
-          'Animating compositor-friendly properties like transform and opacity keeps scrolling buttery smooth across desktop and mobile while respecting user motion preferences.',
+          'Animating compositor friendly properties like transform and opacity keeps scrolling buttery smooth across desktop and mobile while respecting user motion preferences.',
         ],
       },
     ],
@@ -71,7 +71,7 @@ export const blogPosts: BlogPost[] = [
     categoryLabel: 'Conversion, Strategy',
     dateLabel: '8th May 2025',
     heroExcerpt:
-      'Strategic hierarchy turns curiosity into action—clarifying product value above the fold without visual clutter.',
+      'Strategic hierarchy turns curiosity into action, clarifying product value above the fold without visual clutter.',
     detailImage: asset('blog/post-detail.png'),
     sections: [
       {
@@ -91,13 +91,13 @@ export const blogPosts: BlogPost[] = [
     categoryLabel: 'Branding, Systems',
     dateLabel: '24th April 2025',
     heroExcerpt:
-      'Why cohesive type, tactile textures, and disciplined spacing turn early-stage products into memorable brands.',
+      'Why cohesive type, tactile textures, and disciplined spacing turn early stage products into memorable brands.',
     detailImage: asset('blog/post-detail.png'),
     sections: [
       {
         heading: 'Systems That Scale',
         paragraphs: [
-          'A great startup brand isn’t just a logo—it’s a repeatable visual language across product screens, pitch decks, and marketing pages that grows cleanly without endless redesigns.',
+          'A great startup brand is not just a logo. It is a repeatable visual language across product screens, pitch decks, and marketing pages that grows cleanly without endless redesigns.',
         ],
       },
     ],
@@ -111,7 +111,7 @@ export const blogPosts: BlogPost[] = [
     categoryLabel: 'Architecture, Web',
     dateLabel: '12th April 2025',
     heroExcerpt:
-      'Evaluating custom React builds versus no-code stacks depending on team cadence, interactivity, and product roadmap.',
+      'Evaluating custom React builds versus visual development stacks depending on team cadence, interactivity, and product roadmap.',
     detailImage: asset('blog/post-detail.png'),
     sections: [
       {
@@ -131,7 +131,7 @@ export const blogPosts: BlogPost[] = [
     categoryLabel: 'Craft, UI/UX',
     dateLabel: '29th March 2025',
     heroExcerpt:
-      'Micro-interactions, hairline borders, and tactile shadows quietly shape how users trust a brand in the first five seconds.',
+      'Micro interactions, hairline borders, and tactile shadows quietly shape how users trust a brand in the first five seconds.',
     detailImage: asset('blog/post-detail.png'),
     sections: [
       {

@@ -10,7 +10,7 @@ export const works: WorkItem[] = [
     year: '2026',
     role: 'Lead Web & Brand Designer',
     services: ['Website Design', 'Visual Identity', 'UI/UX Design', 'Development'],
-    text: 'An atmospheric editorial portfolio and brand system for Onyx Architecture Studio—highlighting timber craft, spatial restraint, and studio culture.',
+    text: 'An atmospheric editorial portfolio and brand system for Onyx Architecture Studio, highlighting timber craft, spatial restraint, and studio culture.',
     background: asset('works/onyx-cover.jpg'),
     cover: asset('works/onyx-cover.jpg'),
     heroImage: asset('works/onyx-cover.jpg'),
@@ -19,12 +19,12 @@ export const works: WorkItem[] = [
     categoryLabel: 'Architecture, Website Design',
     dateLabel: '30th May 2026',
     discoveryParagraphs: [
-      'Onyx Architecture Studio needed a digital presence that felt as quiet, grounded, and material-driven as their residential and coastal builds. Through workshops with the partners, we mapped how prospective clients explore completed spaces, studio philosophy, and team credentials.',
-      'We structured the experience around calm full-bleed architectural photography, crisp monochrome contrast, and an editorial hierarchy that lets timber textures and spatial proportions breathe across every breakpoint.',
+      'Onyx Architecture Studio needed a digital presence that felt as quiet, grounded, and material driven as their residential and coastal builds. Through workshops with the partners, we mapped how prospective clients explore completed spaces, studio philosophy, and team credentials.',
+      'We structured the experience around calm full bleed architectural photography, crisp monochrome contrast, and an editorial hierarchy that lets timber textures and spatial proportions breathe across every breakpoint.',
     ],
     creationParagraphs: [
-      'We designed a bespoke portfolio system pairing expressive serif-and-sans typography with dark atmospheric sections for team profiles, selected clients, and key practice milestones.',
-      'The final handoff delivered a scalable project archive, modular case-study templates, and a responsive build engineered for effortless visual storytelling.',
+      'We designed a bespoke portfolio system pairing expressive serif and sans typography with dark atmospheric sections for team profiles, selected clients, and key practice milestones.',
+      'The final handoff delivered a scalable project archive, modular case study templates, and a responsive build engineered for effortless visual storytelling.',
     ],
     clientQuote:
       'RhinoxLabs translated our architectural philosophy into a sharp, composed website that feels unmistakably ours.',
@@ -48,17 +48,17 @@ export const works: WorkItem[] = [
     categoryLabel: 'Luxury Travel, Web Platform',
     dateLabel: '18th March 2025',
     discoveryParagraphs: [
-      'Rooted in Zürich and Zermatt, Casa crafts invitation-only expeditions spanning alpine retreats, coastal escapes, and remote cultural routes across four continents. Their digital platform needed to convey effortless Swiss precision while sparking immediate wanderlust.',
+      'Rooted in Zürich and Zermatt, Casa crafts bespoke expeditions spanning alpine retreats, coastal escapes, and remote cultural routes across four continents. Their digital platform needed to convey effortless Swiss precision while sparking immediate wanderlust.',
       'We audited traveler inquiry flows and restructured destination discovery around clean regional filters, editorial itinerary previews, and transparent seasonal departure windows.',
     ],
     creationParagraphs: [
-      'We paired crisp light-surface layouts and cobalt-blue editorial italic accents with an interactive departure calendar and a streamlined “Plan Your Journey” brief intake.',
+      'We paired crisp light surface layouts and cobalt blue editorial italic accents with an interactive departure calendar and a streamlined "Plan Your Journey" brief intake.',
       'The resulting design system unifies curated destination cards, dark showcase chapters, and concierge inquiry touchpoints into one cohesive travel house experience.',
     ],
     clientQuote:
       'Working with RhinoxLabs elevated our digital flagship into a calm, intuitive journey from first click to departure.',
     clientAuthor: 'Claire Laurent',
-    clientRole: 'Co-founder, Casa',
+    clientRole: 'Cofounder, Casa',
   },
   {
     slug: 'bakeri',
@@ -68,7 +68,7 @@ export const works: WorkItem[] = [
     year: '2025',
     role: 'Brand & eCommerce Designer',
     services: ['Brand Design', 'Website Design', 'eCommerce UX', 'Development'],
-    text: 'A bold, tactile storefront and brand identity for Bakeri—celebrating freshly baked pastries, specialty drinks, and joyful online ordering.',
+    text: 'A bold, tactile storefront and brand identity for Bakeri, celebrating freshly baked pastries, specialty drinks, and joyful online ordering.',
     background: asset('works/bakeri-cover.jpg'),
     cover: asset('works/bakeri-cover.jpg'),
     heroImage: asset('works/bakeri-cover.jpg'),
@@ -77,15 +77,15 @@ export const works: WorkItem[] = [
     categoryLabel: 'Food & Beverage, eCommerce',
     dateLabel: '12th November 2025',
     discoveryParagraphs: [
-      'Bakeri wanted an energetic online storefront that captured the warmth and indulgence of their morning pastry counter while making same-day cake and drink orders effortless on mobile and desktop.',
-      'We mapped customer browsing habits around visual cravings—putting mouthwatering hero photography, category filters for drinks and pastries, and social proof front and center.',
+      'Bakeri wanted an energetic online storefront that captured the warmth and indulgence of their morning pastry counter while making same day cake and drink orders effortless on mobile and desktop.',
+      'We mapped customer browsing habits around visual cravings, putting mouthwatering hero photography, category filters for drinks and pastries, and social proof front and center.',
     ],
     creationParagraphs: [
-      'We crafted an expressive visual system combining warm cream surfaces, rich espresso typography, playful pastel accents, and a signature “Fresh Joy” ribbon motif.',
-      'Equipped with modular product cards, flavor storytelling blocks, and a frictionless “Order Now” flow, the new site turned casual visitors into repeat bakery regulars.',
+      'We crafted an expressive visual system combining warm cream surfaces, rich espresso typography, playful pastel accents, and a signature "Fresh Joy" ribbon motif.',
+      'Equipped with modular product cards, flavor storytelling blocks, and a frictionless "Order Now" flow, the new site turned casual visitors into repeat bakery regulars.',
     ],
     clientQuote:
-      'RhinoxLabs brought unstoppable energy and appetite appeal to our brand—online pastry orders took off right from launch.',
+      'RhinoxLabs brought unstoppable energy and appetite appeal to our brand, and online pastry orders took off right from launch.',
     clientAuthor: 'Marcus Hale',
     clientRole: 'Founder, Bakeri',
   },

@@ -2,8 +2,9 @@ import { asset } from '@/utils';
 
 export const siteConfig = {
   name: 'RhinoxLabs',
-  title: 'RhinoxLabs — Creative Design Studio | Kathmandu, Nepal',
-  description: 'A Kathmandu-based design partner for sharper digital brands and websites.',
+  title: 'RhinoxLabs | From Sketch to Design, Development & Deployment',
+  description:
+    'A Kathmandu studio taking digital products from first sketch and brand design to full stack development and live deployment.',
   status: 'Available for New Projects',
   location: 'Kathmandu, Nepal',
   contactEmail: 'hello@rhinoxlabs.com',
@@ -34,18 +35,18 @@ export const clientLogos = [
 ];
 
 export const capabilities: string[] = [
-  'Branding',
-  'Logo',
-  'Website',
-  'Illustration',
-  'Interface',
-  'Strategy',
+  'Sketch & Strategy',
+  'Product Design',
+  'Logo & Branding',
+  'Full Stack Dev',
+  'Deployment',
+  'Scale',
 ];
 
 export const tickers = {
-  heroOrange: ['Website Design', 'Brand Design', 'Logo Design'],
-  heroDark: ['Kathmandu, Nepal', '10 Years of Experience', 'Over 100 Customers'],
-  services: ['Brand Design', 'Website Design', 'Logo Design'],
+  heroOrange: ['First Sketch', 'Product & Brand Design', 'Full Stack Development', 'Live Deployment'],
+  heroDark: ['Kathmandu, Nepal', 'Design, Build & Deploy', 'Over 20 Customers'],
+  services: ['Product Design', 'Web Design', 'Logo Design'],
   contactEmail: ['hello@rhinoxlabs.com', 'hello@rhinoxlabs.com', 'hello@rhinoxlabs.com'],
 };
 

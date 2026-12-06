@@ -3,39 +3,39 @@ import type { StudioHighlight, ToolItem } from '@/types';
 
 export const studioProfile = {
   ghostTitle: 'Who We Are',
-  title: 'Design & Engineering',
+  title: 'From Sketch to Deployment',
   name: 'RhinoxLabs',
   description:
-    'RhinoxLabs is a Kathmandu-based creative technology studio partnering with ambitious startups and product teams worldwide. We unite sharp brand systems, intuitive product UI, and modern frontend engineering — shipping standout digital experiences built for scale.',
+    'RhinoxLabs is a creative technology studio in Kathmandu partnering with ambitious founders and product teams worldwide. We handle the complete journey from first paper sketch, logo, and product design to full stack development and live production deployment.',
   image: asset('brand/rhinoxlabs-studio.jpg'),
   orbitImage: asset('brand/rhinoxlabs-seal.svg'),
 };
 
 export const studioHighlights: StudioHighlight[] = [
-  { title: 'Brand Systems & Visual Identity', meta: '01 · Strategy' },
-  { title: 'Product UI/UX & Design Architecture', meta: '02 · Systems' },
-  { title: 'Web Platforms & Frontend Engineering', meta: '03 · Build' },
-  { title: 'Async Delivery & Rapid Iteration', meta: '04 · Scale' },
+  { title: 'Concept Sketching & Brand Strategy', meta: '01 · Sketch' },
+  { title: 'Product UI/UX, Brand & Logo Design', meta: '02 · Design' },
+  { title: 'Full Stack Web & App Development', meta: '03 · Develop' },
+  { title: 'Cloud Hosting, CI/CD & Live Launch', meta: '04 · Deploy' },
 ];
 
 export const dailyStackTools: ToolItem[] = [
   {
-    name: 'Framer - Development',
+    name: 'Framer (Development)',
     badge: 'PRO',
     description:
-      'By uniting design, prototyping, and development, the platform empowers creators to craft visually striking, high-performance websites all in one seamless workflow.',
+      'By uniting design, prototyping, and development, the platform empowers creators to craft visually striking, high performance websites all in one seamless workflow.',
     icon: asset('tools/framer.svg'),
   },
   {
-    name: 'Notion - Productivity',
+    name: 'Notion (Productivity)',
     description:
-      'Notion is an all-in-one workspace that combines note-taking, task management and collaboration features with a flexible, customizable interface.',
+      'Notion is an all in one workspace that combines note taking, task management, and collaboration features with a flexible, customizable interface.',
     icon: asset('tools/notion.svg'),
   },
   {
     name: 'Webflow',
     description:
-      'Where design, CMS, and development come together — perfect for building fast and visually rich websites without code.',
+      'Where design, CMS, and development come together to build fast and visually rich websites cleanly.',
     icon: asset('tools/webflow.svg'),
   },
 ];

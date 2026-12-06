@@ -17,7 +17,7 @@ export const WorkDetailPage: FC<WorkDetailPageProps> = ({ slug }) => {
     <>
       <SubpageHero
         kicker={`${work.categoryLabel} · ${work.dateLabel}`}
-        title={`${work.name} — ${work.headlineTail}`}
+        title={`${work.name}: ${work.headlineTail}`}
         subtitle={work.text}
       />
 

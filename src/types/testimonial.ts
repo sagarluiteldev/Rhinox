@@ -3,8 +3,6 @@ export interface TestimonialItem {
   total: string
   quote: string
   author: string
-  role: string
-  image: string
 }
 
 export interface StudioStat {

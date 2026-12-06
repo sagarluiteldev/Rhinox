@@ -6,10 +6,10 @@ import { FaqSection } from '@/sections';
 import { asset } from '@/utils';
 
 const SERVICE_OPTIONS = [
-  'Web Design',
-  'Brand Design',
+  'Web Design & Development',
+  'Product & Brand Design',
   'Logo Design',
-  'Full Design Subscription',
+  'Full Sketch to Deployment Build',
   'Other',
 ];
 
@@ -130,7 +130,7 @@ export const ContactPage = () => {
                 aria-live="polite"
               >
                 {submitted
-                  ? 'Thank you — your project inquiry has been received.'
+                  ? 'Thank you. Your project inquiry has been received.'
                   : ''}
               </p>
             </form>

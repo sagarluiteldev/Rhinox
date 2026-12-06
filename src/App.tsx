@@ -16,15 +16,15 @@ import {
 import { useRouter } from '@/utils';
 
 const getPageTitle = (path: string): string => {
-  if (path === '/works') return `Works — ${siteConfig.name}`;
-  if (path.startsWith('/works/')) return `Case Study — ${siteConfig.name}`;
-  if (path === '/services') return `Services — ${siteConfig.name}`;
-  if (path === '/about') return `About — ${siteConfig.name}`;
-  if (path === '/blog') return `Blog — ${siteConfig.name}`;
-  if (path.startsWith('/blog/')) return `Article — ${siteConfig.name}`;
-  if (path === '/contact') return `Contact — ${siteConfig.name}`;
-  if (path === '/privacy-policy') return `Privacy Policy — ${siteConfig.name}`;
-  if (path === '/terms-and-condition') return `Terms of Service — ${siteConfig.name}`;
+  if (path === '/works') return `Works | ${siteConfig.name}`;
+  if (path.startsWith('/works/')) return `Case Study | ${siteConfig.name}`;
+  if (path === '/services') return `Services | ${siteConfig.name}`;
+  if (path === '/about') return `About | ${siteConfig.name}`;
+  if (path === '/blog') return `Blog | ${siteConfig.name}`;
+  if (path.startsWith('/blog/')) return `Article | ${siteConfig.name}`;
+  if (path === '/contact') return `Contact | ${siteConfig.name}`;
+  if (path === '/privacy-policy') return `Privacy Policy | ${siteConfig.name}`;
+  if (path === '/terms-and-condition') return `Terms of Service | ${siteConfig.name}`;
   return siteConfig.title;
 };
 
