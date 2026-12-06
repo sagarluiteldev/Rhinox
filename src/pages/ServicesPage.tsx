@@ -1,6 +1,6 @@
 import { Arrow, SubpageHero } from '@/components/common';
 import { serviceNames, servicePageCopy, services } from '@/data';
-import { ContactSection, FaqSection, WhyChooseUsSection } from '@/sections';
+import { ContactSection, FaqSection } from '@/sections';
 import { Link } from '@/utils';
 
 export const ServicesPage = () => (
@@ -66,7 +66,6 @@ export const ServicesPage = () => (
       </div>
     </section>
 
-    <WhyChooseUsSection />
     <FaqSection />
     <ContactSection />
   </>

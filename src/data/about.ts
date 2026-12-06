@@ -1,5 +1,5 @@
 import { asset } from '@/utils';
-import type { StudioHighlight, ToolItem, WhyChooseUsItem } from '@/types';
+import type { StudioHighlight, ToolItem } from '@/types';
 
 export const studioProfile = {
   ghostTitle: 'Who We Are',
@@ -37,40 +37,5 @@ export const dailyStackTools: ToolItem[] = [
     description:
       'Where design, CMS, and development come together — perfect for building fast and visually rich websites without code.',
     icon: asset('tools/webflow.svg'),
-  },
-];
-
-export const whyChooseUsItems: WhyChooseUsItem[] = [
-  {
-    title: 'Dependable Engineering',
-    eyebrow: 'Technical Foundation',
-    highlight: 'Built to Scale',
-    description:
-      'Resilient, cleanly structured architectures built with rigor—delivering dependable velocity and seamless performance far beyond launch.',
-    icon: 'engineering',
-  },
-  {
-    title: 'Inventive Craft',
-    eyebrow: 'Visual Distinction',
-    highlight: 'Category-Defining',
-    description:
-      'Original design systems shaped with clarity and restraint—elevating ambitious digital products into unmistakable brands.',
-    icon: 'creative',
-  },
-  {
-    title: 'Human-Centered Build',
-    eyebrow: 'Intuitive Journeys',
-    highlight: 'Driven by Clarity',
-    description:
-      'Every interaction is crafted around real human intuition—turning intricate workflows into frictionless experiences that earn lasting trust.',
-    icon: 'human',
-  },
-  {
-    title: 'Enduring Stewardship',
-    eyebrow: 'Shared Momentum',
-    highlight: 'Multi-Year Alignment',
-    description:
-      'A committed creative and technical ally alongside your team—continually refining systems as your roadmap and ambition compound.',
-    icon: 'partnership',
   },
 ];

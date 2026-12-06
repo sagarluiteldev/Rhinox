@@ -4,7 +4,6 @@ import {
   AboutSection,
   ContactSection,
   TestimonialsSection,
-  WhyChooseUsSection,
 } from '@/sections';
 
 export const AboutPage = () => (
@@ -44,7 +43,6 @@ export const AboutPage = () => (
       </div>
     </section>
 
-    <WhyChooseUsSection />
     <TestimonialsSection />
     <ContactSection />
   </>

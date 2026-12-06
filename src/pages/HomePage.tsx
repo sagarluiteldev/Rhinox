@@ -8,7 +8,6 @@ import {
   ServicesSection,
   TestimonialsSection,
   TickerSection,
-  WhyChooseUsSection,
   WorksSection,
 } from '@/sections';
 
@@ -24,7 +23,6 @@ export const HomePage = () => (
     <WorksSection />
     <ServicesSection />
     <AboutSection />
-    <WhyChooseUsSection />
     <FaqSection />
     <ContactSection />
   </>

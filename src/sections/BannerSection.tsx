@@ -1,19 +1,90 @@
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { clientLogos } from '@/data';
 import { asset } from '@/utils';
 
+const PROMO_VIDEO_SRC = encodeURI(asset('promo video/rhinoxlabs-promo-1080p.mp4'));
+
 export const BannerSection = () => {
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [isMuted, setIsMuted] = useState(true);
   const marqueeLogos = [...clientLogos, ...clientLogos, ...clientLogos, ...clientLogos];
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    video.muted = true;
+    void video.play().catch(() => {});
+  }, []);
+
+  const handleToggleMute = () => {
+    const video = videoRef.current;
+    const nextMuted = !isMuted;
+    setIsMuted(nextMuted);
+
+    if (video) {
+      video.muted = nextMuted;
+      if (!nextMuted && video.paused) {
+        void video.play().catch(() => {});
+      }
+    }
+  };
 
   return (
     <section className="banner-section" aria-label="Portfolio Showcase & Tech Stack">
       <div className="banner-frame">
-        <img
-          src={asset('brand/banner-showcase.png')}
-          alt="RhinoxLabs design showcase collage"
-          className="banner-img"
-          decoding="sync"
-          fetchPriority="high"
+        <video
+          ref={videoRef}
+          src={PROMO_VIDEO_SRC}
+          className="banner-video"
+          autoPlay
+          loop
+          muted={isMuted}
+          playsInline
+          preload="auto"
+          aria-label="RhinoxLabs studio promo video"
         />
+
+        <button
+          type="button"
+          className="banner-audio-toggle"
+          onClick={handleToggleMute}
+          aria-label={isMuted ? 'Unmute promo video' : 'Mute promo video'}
+        >
+          {isMuted ? (
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+              <line x1="23" y1="9" x2="17" y2="15" />
+              <line x1="17" y1="9" x2="23" y2="15" />
+            </svg>
+          ) : (
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+            </svg>
+          )}
+          <span>{isMuted ? 'Unmute' : 'Mute'}</span>
+        </button>
       </div>
 
       <div className="client-marquee-band" aria-hidden="true">
@@ -24,7 +95,7 @@ export const BannerSection = () => {
                 src={logo.src}
                 alt=""
                 className="tech-logo-icon"
-                style={{ width: `${logo.width}px`, height: `${logo.width}px` }}
+                style={{ '--logo-size': `${logo.width}px` } as CSSProperties}
               />
               <span className="tech-logo-name">{logo.name}</span>
             </div>

@@ -1,6 +1,5 @@
 export * from './work'
 export * from './service'
-export * from './whyChooseUs'
 export * from './testimonial'
 export * from './faq'
 export * from './blog'
