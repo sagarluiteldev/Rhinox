@@ -9,7 +9,7 @@ export const services: ServicesMap = {
     details: ['UX/UI Design', 'Responsive Layouts', 'Web Development'],
     price: '$250',
     timeline: '1 – 2 Months',
-    image: asset('services/web-design.png'),
+    image: asset('services/web-design.jpg'),
   },
   'Brand Design': {
     copy: 'We build bold, cohesive brand identities that leave a lasting impression.',

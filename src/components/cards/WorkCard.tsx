@@ -14,17 +14,7 @@ export const WorkCard: FC<WorkCardProps> = ({ work, index }) => {
 
   return (
     <article className="work-card" style={cardStyle}>
-      <img
-        src={work.background}
-        alt=""
-        className="work-card-bg"
-        loading="lazy"
-        aria-hidden="true"
-      />
-      <div className="work-card-noise" aria-hidden="true" />
-      <div className="work-card-scrim" aria-hidden="true" />
-
-      <div className="work-card-content">
+      <div className="work-card-panel">
         <div className="work-card-top">
           <h3 className="work-card-title">
             <Link to={detailPath} className="work-card-title-link">
@@ -34,35 +24,33 @@ export const WorkCard: FC<WorkCardProps> = ({ work, index }) => {
           <span className="work-card-year">{work.year}</span>
         </div>
 
-        <div className="work-card-body">
-          <Link
-            to={detailPath}
-            className="work-card-cover-link"
-            aria-label={`View ${work.name} case study`}
-          >
-            <img
-              src={work.cover}
-              alt={`${work.name} showcase preview`}
-              className="work-card-cover-img"
-              loading="lazy"
-            />
-          </Link>
-
-          <div className="work-card-info">
-            <div className="work-card-meta-group">
-              <div>
-                <p className="work-meta-label">Role</p>
-                <p className="work-meta-value">{work.role}</p>
-              </div>
-              <div>
-                <p className="work-meta-label">Services</p>
-                <p className="work-meta-value">{work.services.join(', ')}</p>
-              </div>
+        <div className="work-card-info">
+          <div className="work-card-meta-group">
+            <div>
+              <p className="work-meta-label">Role</p>
+              <p className="work-meta-value">{work.role}</p>
             </div>
-            <p className="work-card-summary">{work.text}</p>
+            <div>
+              <p className="work-meta-label">Services</p>
+              <p className="work-meta-value">{work.services.join(', ')}</p>
+            </div>
           </div>
+          <p className="work-card-summary">{work.text}</p>
         </div>
       </div>
+
+      <Link
+        to={detailPath}
+        className="work-card-media"
+        aria-label={`View ${work.name} case study`}
+      >
+        <img
+          src={work.background}
+          alt={`${work.name} showcase preview`}
+          className="work-card-bg"
+          loading="lazy"
+        />
+      </Link>
     </article>
   );
 };

@@ -3,11 +3,6 @@
    ========================================================================== */
 
 @media (max-width: 1120px) {
-  .work-card-body {
-    grid-template-columns: 380px minmax(0, 1fr);
-    gap: 40px;
-  }
-
   .about-grid {
     grid-template-columns: 380px minmax(0, 1fr);
     gap: 40px;
@@ -26,7 +21,7 @@
 
 @media (max-width: 960px) {
   .testimonials-grid,
-  .work-card-body,
+  .work-card,
   .about-grid,
   .contact-inner,
   .contact-page-grid,
@@ -39,6 +34,16 @@
   .stats-card,
   .testimonial-card {
     min-height: 400px;
+  }
+
+  .work-card {
+    min-height: auto;
+  }
+
+  .work-card-media {
+    order: -1;
+    min-height: 0;
+    aspect-ratio: 4 / 3;
   }
 
   .blog-grid,
@@ -332,27 +337,24 @@
   .work-card {
     position: relative;
     top: auto;
-    padding: 28px 20px 32px;
+    width: calc(100% - 16px);
+    max-width: var(--width-frame);
+    min-height: auto;
     border-radius: 24px;
   }
 
-  .work-card-scrim {
-    background: linear-gradient(
-      180deg,
-      rgba(10, 10, 10, 0.28) 0%,
-      rgba(10, 10, 10, 0.84) 55%,
-      rgba(10, 10, 10, 0.94) 100%
-    );
+  .work-card-panel {
+    padding: 24px 20px 28px;
+    gap: 20px;
   }
 
   .work-card-title-link {
-    font-size: 36px;
-    line-height: 42px;
+    font-size: 32px;
+    line-height: 38px;
   }
 
-  .work-card-body {
-    gap: 28px;
-    padding-top: 24px;
+  .work-card-info {
+    gap: 18px;
   }
 
   /* Services */
