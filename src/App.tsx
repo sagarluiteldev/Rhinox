@@ -1,5 +1,5 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
-import { Footer, Header, Preloader } from '@/components/layout';
+import { useEffect, useRef } from 'react';
+import { Footer, Header } from '@/components/layout';
 import { privacyPolicySections, siteConfig, termsSections } from '@/data';
 import { useScrollAnimations } from '@/hooks';
 import {
@@ -28,43 +28,16 @@ const getPageTitle = (path: string): string => {
   return siteConfig.title;
 };
 
-const getInitialReducedMotion = (): boolean =>
-  typeof window !== 'undefined' &&
-  window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
 export function App() {
   const rootRef = useRef<HTMLDivElement>(null);
   const { pathname } = useRouter();
   const normalizedPath = pathname === '/' ? '/' : pathname.replace(/\/+$/, '');
-  const [siteReady, setSiteReady] = useState<boolean>(getInitialReducedMotion);
-  const [showPreloader, setShowPreloader] = useState<boolean>(
-    () => !getInitialReducedMotion(),
-  );
 
   useScrollAnimations(rootRef, normalizedPath);
 
   useEffect(() => {
     document.title = getPageTitle(normalizedPath);
   }, [normalizedPath]);
-
-  useEffect(() => {
-    if (!siteReady) {
-      document.body.style.overflow = 'hidden';
-      return () => {
-        document.body.style.overflow = '';
-      };
-    }
-    document.body.style.overflow = '';
-    return undefined;
-  }, [siteReady]);
-
-  const handleRevealStart = useCallback(() => {
-    setSiteReady(true);
-  }, []);
-
-  const handlePreloaderFinish = useCallback(() => {
-    setShowPreloader(false);
-  }, []);
 
   const renderRoute = () => {
     if (normalizedPath === '/works') return <WorksPage />;
@@ -90,25 +63,11 @@ export function App() {
   };
 
   return (
-    <>
-      {showPreloader ? (
-        <Preloader
-          onRevealStart={handleRevealStart}
-          onFinish={handlePreloaderFinish}
-        />
-      ) : null}
-
-      <div
-        ref={rootRef}
-        className={`site-shell ${
-          siteReady ? 'site-shell--ready' : 'site-shell--preloading'
-        }`}
-      >
-        <Header />
-        <main>{renderRoute()}</main>
-        <Footer />
-      </div>
-    </>
+    <div ref={rootRef} className="site-shell">
+      <Header />
+      <main>{renderRoute()}</main>
+      <Footer />
+    </div>
   );
 }
 

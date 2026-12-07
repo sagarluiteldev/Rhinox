@@ -15,7 +15,7 @@ export const works: WorkItem[] = [
     cover: asset('works/onyx-cover.jpg'),
     heroImage: asset('works/onyx-cover.jpg'),
     detailImage: asset('works/onyx-cover.jpg'),
-    reviewImage: asset('works/archin-review.png'),
+    reviewImage: asset('works/onyx-review.jpg'),
     categoryLabel: 'Architecture, Website Design',
     dateLabel: '30th May 2026',
     discoveryParagraphs: [
@@ -44,7 +44,7 @@ export const works: WorkItem[] = [
     cover: asset('works/casa-cover.jpg'),
     heroImage: asset('works/casa-cover.jpg'),
     detailImage: asset('works/casa-cover.jpg'),
-    reviewImage: asset('testimonials/client-2.png'),
+    reviewImage: asset('works/casa-review.jpg'),
     categoryLabel: 'Luxury Travel, Web Platform',
     dateLabel: '18th March 2025',
     discoveryParagraphs: [
@@ -73,7 +73,7 @@ export const works: WorkItem[] = [
     cover: asset('works/bakeri-cover.jpg'),
     heroImage: asset('works/bakeri-cover.jpg'),
     detailImage: asset('works/bakeri-cover.jpg'),
-    reviewImage: asset('testimonials/client-3.png'),
+    reviewImage: asset('works/bakeri-review.jpg'),
     categoryLabel: 'Food & Beverage, eCommerce',
     dateLabel: '12th November 2025',
     discoveryParagraphs: [

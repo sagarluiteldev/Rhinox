@@ -98,7 +98,7 @@ export const BannerSection = () => {
 
           <button
             type="button"
-            className="banner-control-btn"
+            className="banner-control-btn banner-control-btn--mute"
             onClick={handleToggleMute}
             aria-label={isMuted ? 'Unmute promo video' : 'Mute promo video'}
           >
