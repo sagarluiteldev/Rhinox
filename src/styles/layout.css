@@ -308,6 +308,13 @@ main {
   color: var(--accent);
 }
 
+.footer-col-btn {
+  padding: 0;
+  text-align: left;
+  background: transparent;
+  border: 0;
+}
+
 .footer-meta-row {
   display: flex;
   align-items: center;

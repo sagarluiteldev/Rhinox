@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { CookieConsentProvider } from '@/components/common';
 import { Footer, Header } from '@/components/layout';
 import { privacyPolicySections, siteConfig, termsSections } from '@/data';
 import { useScrollAnimations } from '@/hooks';
@@ -13,7 +14,7 @@ import {
   WorkDetailPage,
   WorksPage,
 } from '@/pages';
-import { useRouter } from '@/utils';
+import { trackPageView, useRouter } from '@/utils';
 
 const getPageTitle = (path: string): string => {
   if (path === '/works') return `Works | ${siteConfig.name}`;
@@ -36,7 +37,9 @@ export function App() {
   useScrollAnimations(rootRef, normalizedPath);
 
   useEffect(() => {
-    document.title = getPageTitle(normalizedPath);
+    const title = getPageTitle(normalizedPath);
+    document.title = title;
+    trackPageView(normalizedPath, title);
   }, [normalizedPath]);
 
   const renderRoute = () => {
@@ -63,11 +66,13 @@ export function App() {
   };
 
   return (
-    <div ref={rootRef} className="site-shell">
-      <Header />
-      <main>{renderRoute()}</main>
-      <Footer />
-    </div>
+    <CookieConsentProvider>
+      <div ref={rootRef} className="site-shell">
+        <Header />
+        <main>{renderRoute()}</main>
+        <Footer />
+      </div>
+    </CookieConsentProvider>
   );
 }
 

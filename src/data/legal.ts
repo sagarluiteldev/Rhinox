@@ -23,7 +23,8 @@ export const privacyPolicySections: LegalSection[] = [
   {
     heading: 'Cookies Technologies',
     paragraphs: [
-      'Cookies are small files stored on your device that help us understand how you interact with our website. We use them to analyze and measure traffic and tailor your browsing experience. You can choose to disable or manage cookies through your browser settings at any time; disabling cookies may limit some site functionality, but it won’t prevent access to most of our content.',
+      'Cookies are small files stored on your device. Strictly necessary storage remembers your privacy choices and keeps site navigation reliable. Optional analytics cookies (Google Analytics 4 via Consent Mode v2) and marketing signals remain disabled by default and load only if you explicitly opt in.',
+      'You can accept, reject, or customize optional cookies when you first visit, and update or withdraw your consent at any time using the Cookie Settings link in the website footer.',
     ],
   },
   {

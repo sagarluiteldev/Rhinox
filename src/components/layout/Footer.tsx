@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { MouseEvent } from 'react';
+import { useCookieConsent } from '@/components/common';
 import { footerLinks, siteConfig } from '@/data';
 import { Link, useRouter } from '@/utils';
 
@@ -14,6 +15,7 @@ const formatKathmanduTime = (): string =>
 
 export const Footer = () => {
   const { pathname } = useRouter();
+  const { openPreferences } = useCookieConsent();
   const [kathmanduTime, setKathmanduTime] = useState<string>(formatKathmanduTime);
 
   useEffect(() => {
@@ -75,6 +77,15 @@ export const Footer = () => {
                   </Link>
                 </li>
               ))}
+              <li>
+                <button
+                  type="button"
+                  className="footer-col-link footer-col-btn"
+                  onClick={openPreferences}
+                >
+                  Cookie Settings
+                </button>
+              </li>
             </ul>
           </div>
         </div>
