@@ -146,10 +146,7 @@ export const CookieConsentProvider: FC<{ children: ReactNode }> = ({ children })
       {showBanner ? (
         <aside className="cookie-banner" aria-label="Cookie consent">
           <div className="cookie-banner-header">
-            <span className="cookie-banner-badge">
-              <span className="cookie-banner-dot" aria-hidden="true" />
-              Cookie Preferences
-            </span>
+            <span className="cookie-banner-badge">Cookie Preferences</span>
           </div>
 
           <p className="cookie-banner-copy">

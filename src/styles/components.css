@@ -383,15 +383,6 @@
   color: var(--ink-white);
 }
 
-.cookie-banner-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background-color: var(--accent);
-  box-shadow: 0 0 0 4px rgba(255, 77, 0, 0.22);
-  flex-shrink: 0;
-}
-
 .cookie-banner-copy {
   font-size: 13px;
   line-height: 20px;
